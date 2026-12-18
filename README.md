@@ -1,33 +1,60 @@
-**Welcome to Blacky715's GitHub!** 👋
+# Hey there! I'm an AI-First Tech Enthusiast from Nepal 🇳🇵
 
-About Me
+**AI-powered thinking. Creative building. Real-world problem-solving. 🚀**
 
-Hi there! I'm Blacky715, a passionate teenager in 9th grade with a keen interest in coding and technology. My dream is to become a software engineer, and I'm on an exciting journey to make that dream come true!
+I'm a Computer Science student with a strong passion for Artificial Intelligence. My primary focus is exploring and using AI to learn faster, work smarter, create things, solve problems, and turn ideas into reality.
 
-**🌱 Currently Learning: Python**
+I believe AI is more than just a tool — it's a powerful way to rethink what's possible.
 
-**💻 Experienced in: HTML**
+### 🤖 My Main Focus: Artificial Intelligence
+- Generative AI and AI-powered workflows
+- Prompt Engineering
+- AI-assisted software development
+- Exploring LLMs and AI tools
+- AI image and video generation
+- Using AI for research, creativity, productivity, and problem-solving
 
-**🎓 Grade: 9th Grade**
+### 💻 My Tech Stack & Tools
+- **AI Tools:** ChatGPT, Claude, Google Gemini
+- **Programming:** C, JavaScript
+- **Web Development:** HTML, CSS, Node.js
+- **Backend & Database:** Supabase, PostgreSQL
+- **Deployment:** Render
+- **Creative Tools:** Canva, AI Image & Video Generation
 
-**Goals**
+### 🛠️ Featured Project
 
-**Short-Term:** Master Python and start learning JavaScript.
+**Sahayak – Digital Community Reporting Platform**
 
-**Long-Term:** Become a skilled software engineer and contribute to open-source projects.
+A community-focused platform designed to help citizens report local issues and improve communication within communities.
 
-**Hobbies & Interests**
+🌐 **Live Website:** https://sahayak-qptw.onrender.com
 
-📚 Reading tech blogs and articles
+**Built with:** HTML, CSS, JavaScript, Node.js, Supabase, PostgreSQL, and Render.
 
-🎮 Playing video games
+### 🏆 Certifications & Achievements
 
-🚴‍♂️ Cycling
+- **One Million Prompters Initiative – Completed (2026)**  
+  Launched by His Highness Sheikh Hamdan bin Mohammed bin Rashid Al Maktoum, Crown Prince of Dubai, and delivered by the Dubai Future Foundation.
 
-**Get in Touch**
+- **AI Fluency Framework and Foundations – Claude Academy**  
+  Completed on December 5, 2026.
 
-**Email:** kritidasom@gmail.com
+### 🌱 Always Exploring
+- AI agents and intelligent workflows
+- Advanced AI applications
+- AI-assisted programming
+- Software and web development
+- New technologies and emerging innovations
 
-**WhatsApp:** +977 9849795040
+### 💡 My Philosophy
 
-**Instagram:** just_yubraj715
+**Don't just use technology. Use it to create something meaningful.**
+
+I believe the future belongs to people who know how to combine human creativity with the power of AI.
+
+### 🤝 Let's Connect
+
+Always curious. Always experimenting. Always building.
+
+**Learning with AI. Building with AI. Creating for the future.** 🚀
